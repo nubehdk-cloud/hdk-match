@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-17T09:24:13.125Z",
-  "checkedAt": "2026-11-17T09:24:13.125Z",
+  "generatedAt": "2026-11-26T11:09:02.817Z",
+  "checkedAt": "2026-11-26T11:09:02.817Z",
   "timezone": "Europe/Madrid",
   "updatePolicy": {
     "weekday": "TH",
@@ -613,7 +613,7 @@
       "leagueId": "4798",
       "official": true,
       "date": "2026-11-28",
-      "time": "17:00",
+      "time": "14:30",
       "home": "CPLM A",
       "away": "PUMAS",
       "round": "JORNADA 6",
@@ -674,7 +674,7 @@
       "leagueId": "3657",
       "official": true,
       "date": "2026-12-05",
-      "time": null,
+      "time": "13:20",
       "home": "LA NEVERA",
       "away": "BARÇA HOCKEY GEL",
       "round": "JORNADA 13",
@@ -694,7 +694,7 @@
       "leagueId": "3646",
       "official": true,
       "date": "2026-12-05",
-      "time": null,
+      "time": "15:10",
       "home": "LA NEVERA",
       "away": "BARÇA HOCKEY GEL",
       "round": "JORNADA 12",
@@ -724,6 +724,67 @@
       "requiresCallup": true
     },
     {
+      "id": "rfedh_u18:817",
+      "sourceId": "rfedh_u18",
+      "source": "RFEDH",
+      "sourceUrl": "https://www.hockey.fedhielo.com/league/3646",
+      "competition": "Liga Nacional Hockey Hielo U18",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "3646",
+      "official": true,
+      "date": "2026-12-08",
+      "time": "14:30",
+      "home": "BARÇA HOCKEY GEL",
+      "away": "LA NEVERA",
+      "round": "JORNADA 5",
+      "matchId": "817",
+      "venue": null,
+      "requiresCallup": true
+    },
+    {
+      "id": "fmp_juvenil:JORNADA 6:LAS ROZAS:TRES CANTOS A",
+      "sourceId": "fmp_juvenil",
+      "source": "FMP",
+      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
+      "competition": "Liga Juvenil · Madrileña",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "4799",
+      "official": true,
+      "date": "2026-12-12",
+      "time": "13:10",
+      "home": "LAS ROZAS",
+      "away": "TRES CANTOS A",
+      "round": "JORNADA 6",
+      "matchId": null,
+      "venue": "CENTRO DE PATINAJE LAS ROZAS"
+    },
+    {
+      "id": "fmp_infantil:JORNADA 7:LAS ROZAS:TRES CANTOS A",
+      "sourceId": "fmp_infantil",
+      "source": "FMP",
+      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
+      "competition": "Liga Infantil 1 · Madrileña",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "4798",
+      "official": true,
+      "date": "2026-12-12",
+      "time": "14:30",
+      "home": "LAS ROZAS",
+      "away": "TRES CANTOS A",
+      "round": "JORNADA 7",
+      "matchId": null,
+      "venue": "CENTRO DE PATINAJE LAS ROZAS"
+    },
+    {
       "id": "rfedh_u15:507",
       "sourceId": "rfedh_u15",
       "source": "RFEDH",
@@ -743,46 +804,6 @@
       "round": "JORNADA 2",
       "matchId": "507",
       "venue": null
-    },
-    {
-      "id": "fmp_infantil:JORNADA 7:LAS ROZAS:TRES CANTOS A",
-      "sourceId": "fmp_infantil",
-      "source": "FMP",
-      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "competition": "Liga Infantil 1 · Madrileña",
-      "sport": "line",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "4798",
-      "official": true,
-      "date": "2026-12-12",
-      "time": null,
-      "home": "LAS ROZAS",
-      "away": "TRES CANTOS A",
-      "round": "JORNADA 7",
-      "matchId": null,
-      "venue": "CENTRO DE PATINAJE LAS ROZAS"
-    },
-    {
-      "id": "fmp_juvenil:JORNADA 6:LAS ROZAS:TRES CANTOS A",
-      "sourceId": "fmp_juvenil",
-      "source": "FMP",
-      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
-      "competition": "Liga Juvenil · Madrileña",
-      "sport": "line",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "4799",
-      "official": true,
-      "date": "2026-12-12",
-      "time": null,
-      "home": "LAS ROZAS",
-      "away": "TRES CANTOS A",
-      "round": "JORNADA 6",
-      "matchId": null,
-      "venue": "CENTRO DE PATINAJE LAS ROZAS"
     },
     {
       "id": "fmp_infantil_pumas:JORNADA 7:PUMAS:PINGUINOS A",
@@ -1050,26 +1071,6 @@
       "requiresCallup": true
     },
     {
-      "id": "fmp_infantil:JORNADA 8:LAS ROZAS:MAMUTS A",
-      "sourceId": "fmp_infantil",
-      "source": "FMP",
-      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "competition": "Liga Infantil 1 · Madrileña",
-      "sport": "line",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "4798",
-      "official": true,
-      "date": "2027-01-16",
-      "time": null,
-      "home": "LAS ROZAS",
-      "away": "MAMUTS A",
-      "round": "JORNADA 8",
-      "matchId": null,
-      "venue": "CENTRO DE PATINAJE LAS ROZAS"
-    },
-    {
       "id": "fmp_infantil_pumas:JORNADA 8:TRES CANTOS A:PUMAS",
       "sourceId": "fmp_infantil_pumas",
       "source": "FMP",
@@ -1088,6 +1089,26 @@
       "round": "JORNADA 8",
       "matchId": null,
       "venue": "CENTRO DEPORTIVO LAURA OTER"
+    },
+    {
+      "id": "fmp_infantil:JORNADA 8:LAS ROZAS:MAMUTS A",
+      "sourceId": "fmp_infantil",
+      "source": "FMP",
+      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
+      "competition": "Liga Infantil 1 · Madrileña",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "4798",
+      "official": true,
+      "date": "2027-01-17",
+      "time": "12:10",
+      "home": "LAS ROZAS",
+      "away": "MAMUTS A",
+      "round": "JORNADA 8",
+      "matchId": null,
+      "venue": "CENTRO DE PATINAJE LAS ROZAS"
     },
     {
       "id": "rfedh_u15:531",
@@ -1231,6 +1252,27 @@
       "away": "LA NEVERA",
       "round": "JORNADA 10",
       "matchId": "540",
+      "venue": null
+    },
+    {
+      "id": "rfedh_u15:516",
+      "sourceId": "rfedh_u15",
+      "source": "RFEDH",
+      "sourceUrl": "https://www.hockey.fedhielo.com/league/3657",
+      "competition": "Liga Nacional Hockey Hielo U15",
+      "sport": "ice",
+      "players": [
+        "andres",
+        "gaston"
+      ],
+      "leagueId": "3657",
+      "official": true,
+      "date": "2027-02-06",
+      "time": null,
+      "home": "BARÇA HOCKEY GEL",
+      "away": "LA NEVERA",
+      "round": "JORNADA 4",
+      "matchId": "516",
       "venue": null
     },
     {
@@ -1761,48 +1803,6 @@
       "round": "JORNADA 14",
       "matchId": null,
       "venue": "CENTRO DE PATINAJE LAS ROZAS"
-    },
-    {
-      "id": "rfedh_u15:516",
-      "sourceId": "rfedh_u15",
-      "source": "RFEDH",
-      "sourceUrl": "https://www.hockey.fedhielo.com/league/3657",
-      "competition": "Liga Nacional Hockey Hielo U15",
-      "sport": "ice",
-      "players": [
-        "andres",
-        "gaston"
-      ],
-      "leagueId": "3657",
-      "official": true,
-      "date": null,
-      "time": null,
-      "home": "BARÇA HOCKEY GEL",
-      "away": "LA NEVERA",
-      "round": "JORNADA 4",
-      "matchId": "516",
-      "venue": null
-    },
-    {
-      "id": "rfedh_u18:817",
-      "sourceId": "rfedh_u18",
-      "source": "RFEDH",
-      "sourceUrl": "https://www.hockey.fedhielo.com/league/3646",
-      "competition": "Liga Nacional Hockey Hielo U18",
-      "sport": "ice",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "3646",
-      "official": true,
-      "date": null,
-      "time": null,
-      "home": "BARÇA HOCKEY GEL",
-      "away": "LA NEVERA",
-      "round": "JORNADA 5",
-      "matchId": "817",
-      "venue": null,
-      "requiresCallup": true
     }
   ],
   "status": [
@@ -1812,8 +1812,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3657",
       "ok": true,
       "games": 16,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
+      "checkedAt": "2026-11-26T11:09:02.817Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1822,8 +1822,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3646",
       "ok": true,
       "games": 20,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
+      "checkedAt": "2026-11-26T11:09:02.817Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1832,8 +1832,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
+      "checkedAt": "2026-11-26T11:09:02.817Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1842,8 +1842,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
+      "checkedAt": "2026-11-26T11:09:02.817Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1852,29 +1852,30 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
       "ok": true,
       "games": 12,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
+      "checkedAt": "2026-11-26T11:09:02.817Z",
       "mode": "official-browser-calendar"
     },
     {
       "id": "rfep_infantil_oro",
       "label": "Infantil Oro · Las Rozas",
       "officialUrl": "https://www.hockeylinea.fep.es/league/3609?liga=3609&vista=calendar",
-      "ok": true,
+      "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario."
     },
     {
       "id": "rfep_infantil_oro_pumas",
       "label": "Infantil Oro · Pumas Galapagar",
       "officialUrl": "https://www.hockeylinea.fep.es/league/3609?liga=3609&vista=calendar",
-      "ok": true,
+      "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-17T09:24:13.125Z",
-      "checkedAt": "2026-11-17T09:24:13.125Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario."
     }
-  ]
+  ],
+  "weeklySlot": "2026-11-26"
 }
