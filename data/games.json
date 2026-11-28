@@ -1862,9 +1862,11 @@
       "officialUrl": "https://www.hockeylinea.fep.es/league/3609?liga=3609&vista=calendar",
       "ok": false,
       "games": 5,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26",
       "checkedAt": "2026-11-26T11:09:02.817Z",
-      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario."
+      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "mode": "official-user-screenshot",
+      "lastManualUpdateAt": "2026-11-26"
     },
     {
       "id": "rfep_infantil_oro_pumas",
@@ -1872,9 +1874,11 @@
       "officialUrl": "https://www.hockeylinea.fep.es/league/3609?liga=3609&vista=calendar",
       "ok": false,
       "games": 5,
-      "lastSuccessAt": "2026-11-17T09:24:13.125Z",
+      "lastSuccessAt": "2026-11-26",
       "checkedAt": "2026-11-26T11:09:02.817Z",
-      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario."
+      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "mode": "official-user-screenshot",
+      "lastManualUpdateAt": "2026-11-26"
     }
   ],
   "weeklySlot": "2026-11-26"
