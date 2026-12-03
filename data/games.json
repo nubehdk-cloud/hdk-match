@@ -641,26 +641,6 @@
       "venue": "COLEGIO CASTILLA"
     },
     {
-      "id": "fmp_infantil:JORNADA 6:PINGUINOS A:LAS ROZAS",
-      "sourceId": "fmp_infantil",
-      "source": "FMP",
-      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "competition": "Liga Infantil 1 · Madrileña",
-      "sport": "line",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "4798",
-      "official": true,
-      "date": "2026-11-28",
-      "time": "19:00",
-      "home": "PINGÜINOS A",
-      "away": "LAS ROZAS",
-      "round": "JORNADA 6",
-      "matchId": null,
-      "venue": "INST. DEPORT. MUNICIPAL LAS TABLAS"
-    },
-    {
       "id": "rfedh_u15:552",
       "sourceId": "rfedh_u15",
       "source": "RFEDH",
@@ -783,6 +763,28 @@
       "round": "JORNADA 2",
       "matchId": "507",
       "venue": null
+    },
+    {
+      "id": "fmp_infantil:JORNADA 6:PINGUINOS A:LAS ROZAS",
+      "sourceId": "fmp_infantil",
+      "source": "FMP",
+      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
+      "competition": "Liga Infantil 1 · Madrileña",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "4798",
+      "official": true,
+      "date": "2026-12-13",
+      "time": "10:15",
+      "home": "PINGÜINOS A",
+      "away": "LAS ROZAS",
+      "round": "JORNADA 6",
+      "matchId": null,
+      "venue": "INST. DEPORT. MUNICIPAL LAS TABLAS",
+      "dateSource": "team-confirmed",
+      "note": "Aplazado por lluvia del 28/11; nueva fecha confirmada por el equipo."
     },
     {
       "id": "fmp_infantil_pumas:JORNADA 7:PUMAS:PINGUINOS A",
