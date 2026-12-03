@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-26T11:09:02.817Z",
-  "checkedAt": "2026-11-26T11:09:02.817Z",
+  "generatedAt": "2026-12-03T11:06:15.186Z",
+  "checkedAt": "2026-12-03T11:06:15.186Z",
   "timezone": "Europe/Madrid",
   "updatePolicy": {
     "weekday": "TH",
@@ -641,6 +641,26 @@
       "venue": "COLEGIO CASTILLA"
     },
     {
+      "id": "fmp_infantil:JORNADA 6:PINGUINOS A:LAS ROZAS",
+      "sourceId": "fmp_infantil",
+      "source": "FMP",
+      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
+      "competition": "Liga Infantil 1 · Madrileña",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "4798",
+      "official": true,
+      "date": "2026-11-28",
+      "time": "19:00",
+      "home": "PINGÜINOS A",
+      "away": "LAS ROZAS",
+      "round": "JORNADA 6",
+      "matchId": null,
+      "venue": "INST. DEPORT. MUNICIPAL LAS TABLAS"
+    },
+    {
       "id": "rfedh_u15:552",
       "sourceId": "rfedh_u15",
       "source": "RFEDH",
@@ -704,27 +724,6 @@
       "requiresCallup": true
     },
     {
-      "id": "rfedh_u18:817",
-      "sourceId": "rfedh_u18",
-      "source": "RFEDH",
-      "sourceUrl": "https://www.hockey.fedhielo.com/league/3646",
-      "competition": "Liga Nacional Hockey Hielo U18",
-      "sport": "ice",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "3646",
-      "official": true,
-      "date": "2026-12-08",
-      "time": "14:30",
-      "home": "BARÇA HOCKEY GEL",
-      "away": "LA NEVERA",
-      "round": "JORNADA 5",
-      "matchId": "817",
-      "venue": null,
-      "requiresCallup": true
-    },
-    {
       "id": "fmp_juvenil:JORNADA 6:LAS ROZAS:TRES CANTOS A",
       "sourceId": "fmp_juvenil",
       "source": "FMP",
@@ -784,27 +783,6 @@
       "round": "JORNADA 2",
       "matchId": "507",
       "venue": null
-    },
-    {
-      "id": "fmp_infantil:JORNADA 6:PINGUINOS A:LAS ROZAS",
-      "sourceId": "fmp_infantil",
-      "source": "FMP",
-      "sourceUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "competition": "Liga Infantil 1 · Madrileña",
-      "sport": "line",
-      "players": [
-        "andres"
-      ],
-      "leagueId": "4798",
-      "official": true,
-      "date": "2026-12-13",
-      "time": "10:15",
-      "home": "PINGÜINOS A",
-      "away": "LAS ROZAS",
-      "round": "JORNADA 6",
-      "matchId": null,
-      "venue": "INST. DEPORT. MUNICIPAL LAS TABLAS",
-      "userProvidedSchedule": true
     },
     {
       "id": "fmp_infantil_pumas:JORNADA 7:PUMAS:PINGUINOS A",
@@ -1586,6 +1564,27 @@
       "venue": null
     },
     {
+      "id": "rfedh_u18:817",
+      "sourceId": "rfedh_u18",
+      "source": "RFEDH",
+      "sourceUrl": "https://www.hockey.fedhielo.com/league/3646",
+      "competition": "Liga Nacional Hockey Hielo U18",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "leagueId": "3646",
+      "official": true,
+      "date": "2027-03-07",
+      "time": null,
+      "home": "BARÇA HOCKEY GEL",
+      "away": "LA NEVERA",
+      "round": "JORNADA 5",
+      "matchId": "817",
+      "venue": null,
+      "requiresCallup": true
+    },
+    {
       "id": "fmp_infantil:JORNADA 12:TRES CANTOS A:LAS ROZAS",
       "sourceId": "fmp_infantil",
       "source": "FMP",
@@ -1813,8 +1812,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3657",
       "ok": true,
       "games": 16,
-      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1823,8 +1822,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3646",
       "ok": true,
       "games": 20,
-      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1833,8 +1832,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1843,8 +1842,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1853,8 +1852,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
       "ok": true,
       "games": 12,
-      "lastSuccessAt": "2026-11-26T11:09:02.817Z",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
+      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1864,8 +1863,8 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
-      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     },
@@ -1876,11 +1875,11 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-11-26T11:09:02.817Z",
-      "error": "RFEP muestra una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     }
   ],
-  "weeklySlot": "2026-11-26"
+  "weeklySlot": "2026-12-03"
 }
