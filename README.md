@@ -23,3 +23,7 @@ by the weekly federation task.
 
 `npm test` checks snapshot-only reads, APIs, partial failures, fixture identity,
 missing times, Jaca exclusion and Thursday timing across daylight saving changes.
+
+## Convocatorias familiares
+
+Cada partido oficial tiene un botón **No convocado** con confirmación. En partidos compartidos se decide por Andrés o Gastón por separado. Los partidos descartados se ocultan de la agenda del jugador y aparecen en **No convocados**, donde se pueden recuperar. Las selecciones se guardan en localStorage del navegador con la identidad estable del partido: sobreviven a recargas y a las actualizaciones de los jueves, pero **no se sincronizan entre distintos dispositivos o navegadores**. No se modifica la información federativa, Google Calendar ni los archivos de partidos compartidos.
