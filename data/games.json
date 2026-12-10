@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:06:15.186Z",
-  "checkedAt": "2026-12-03T11:06:15.186Z",
+  "generatedAt": "2026-12-10T11:03:53.466Z",
+  "checkedAt": "2026-12-10T11:03:53.466Z",
   "timezone": "Europe/Madrid",
   "updatePolicy": {
     "weekday": "TH",
@@ -1814,8 +1814,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3657",
       "ok": true,
       "games": 16,
-      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "lastSuccessAt": "2026-12-10T11:03:53.466Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1824,8 +1824,8 @@
       "officialUrl": "https://www.hockey.fedhielo.com/league/3646",
       "ok": true,
       "games": 20,
-      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "lastSuccessAt": "2026-12-10T11:03:53.466Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1834,8 +1834,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "lastSuccessAt": "2026-12-10T11:03:53.466Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1844,8 +1844,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
       "ok": true,
       "games": 15,
-      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "lastSuccessAt": "2026-12-10T11:03:53.466Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1854,8 +1854,8 @@
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
       "ok": true,
       "games": 12,
-      "lastSuccessAt": "2026-12-03T11:06:15.186Z",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "lastSuccessAt": "2026-12-10T11:03:53.466Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "mode": "official-browser-calendar"
     },
     {
@@ -1865,7 +1865,7 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
@@ -1877,11 +1877,11 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-03T11:06:15.186Z",
+      "checkedAt": "2026-12-10T11:03:53.466Z",
       "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     }
   ],
-  "weeklySlot": "2026-12-03"
+  "weeklySlot": "2026-12-10"
 }
