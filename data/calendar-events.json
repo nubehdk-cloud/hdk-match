@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:51:27.040Z",
+  "generatedAt": "2026-12-18T05:53:33.593Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -301,6 +301,25 @@
       "calendar": true
     },
     {
+      "id": "cal-6v56eoggl1t4an0tjjc9vccdas-fisico",
+      "title": "Rungsted IK · Preparación física obligatoria",
+      "competition": "Prueba Rungsted IK",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "date": "2027-01-04",
+      "time": "15:15",
+      "place": "away",
+      "venue": "Rungsted IK, Rungsted Kyst",
+      "calendarEventId": "6v56eoggl1t4an0tjjc9vccdas",
+      "sourceId": "calendar",
+      "source": "Calendar",
+      "special": true,
+      "calendar": true,
+      "note": "Llegada obligatoria a las 15:15 para entrenamiento fuera del hielo. Hora de finalización no indicada; equipado y listo a las 16:20."
+    },
+    {
       "id": "cal-6v56eoggl1t4an0tjjc9vccdas",
       "title": "Rungsted IK · Entrenamiento de porteros",
       "competition": "Prueba Rungsted IK",
@@ -339,6 +358,25 @@
       "calendar": true,
       "endTime": "18:45",
       "note": "Confirmado. Continuación de la jornada; equipado y listo a las 17:35."
+    },
+    {
+      "id": "cal-odpp2qg05n6i5d5mlo2qeaqvcg-fisico",
+      "title": "Rungsted IK · Preparación física obligatoria",
+      "competition": "Prueba Rungsted IK",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "date": "2027-01-07",
+      "time": "16:30",
+      "place": "away",
+      "venue": "Rungsted IK, Rungsted Kyst",
+      "calendarEventId": "odpp2qg05n6i5d5mlo2qeaqvcg",
+      "sourceId": "calendar",
+      "source": "Calendar",
+      "special": true,
+      "calendar": true,
+      "note": "Llegada obligatoria a las 16:30 para entrenamiento fuera del hielo. Hora de finalización no indicada; equipado y listo a las 17:35."
     },
     {
       "id": "cal-odpp2qg05n6i5d5mlo2qeaqvcg",
