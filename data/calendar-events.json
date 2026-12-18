@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T08:00:00Z",
+  "generatedAt": "2026-12-18T05:51:27.040Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -302,39 +302,83 @@
     },
     {
       "id": "cal-6v56eoggl1t4an0tjjc9vccdas",
-      "title": "Rungsted IK · Prueba Andrés · Porteros + U16",
+      "title": "Rungsted IK · Entrenamiento de porteros",
       "competition": "Prueba Rungsted IK",
       "sport": "ice",
       "players": [
         "andres"
       ],
       "date": "2027-01-04",
-      "time": null,
+      "time": "16:30",
       "place": "away",
       "venue": "Rungsted IK, Rungsted Kyst",
       "calendarEventId": "6v56eoggl1t4an0tjjc9vccdas",
       "sourceId": "calendar",
       "source": "Calendar",
       "special": true,
-      "calendar": true
+      "calendar": true,
+      "endTime": "17:30",
+      "note": "Confirmado. Llegada 15:15 para preparación física obligatoria. Equipado y listo a las 16:20."
+    },
+    {
+      "id": "cal-6v56eoggl1t4an0tjjc9vccdas-u16",
+      "title": "Rungsted IK · Entrenamiento U16",
+      "competition": "Prueba Rungsted IK",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "date": "2027-01-04",
+      "time": "17:45",
+      "place": "away",
+      "venue": "Rungsted IK, Rungsted Kyst",
+      "calendarEventId": "6v56eoggl1t4an0tjjc9vccdas",
+      "sourceId": "calendar",
+      "source": "Calendar",
+      "special": true,
+      "calendar": true,
+      "endTime": "18:45",
+      "note": "Confirmado. Continuación de la jornada; equipado y listo a las 17:35."
     },
     {
       "id": "cal-odpp2qg05n6i5d5mlo2qeaqvcg",
-      "title": "Rungsted IK · Prueba Andrés · U16",
+      "title": "Rungsted IK · Entrenamiento U16",
       "competition": "Prueba Rungsted IK",
       "sport": "ice",
       "players": [
         "andres"
       ],
       "date": "2027-01-07",
-      "time": null,
+      "time": "17:45",
       "place": "away",
       "venue": "Rungsted IK, Rungsted Kyst",
       "calendarEventId": "odpp2qg05n6i5d5mlo2qeaqvcg",
       "sourceId": "calendar",
       "source": "Calendar",
       "special": true,
-      "calendar": true
+      "calendar": true,
+      "endTime": "19:00",
+      "note": "Confirmado. Llegada 16:30 para preparación física obligatoria. Equipado y listo a las 17:35."
+    },
+    {
+      "id": "cal-odpp2qg05n6i5d5mlo2qeaqvcg-u19",
+      "title": "Rungsted IK · Entrenamiento U19 (provisional)",
+      "competition": "Prueba Rungsted IK",
+      "sport": "ice",
+      "players": [
+        "andres"
+      ],
+      "date": "2027-01-07",
+      "time": "19:15",
+      "place": "away",
+      "venue": "Rungsted IK, Rungsted Kyst",
+      "calendarEventId": "odpp2qg05n6i5d5mlo2qeaqvcg",
+      "sourceId": "calendar",
+      "source": "Calendar",
+      "special": true,
+      "calendar": true,
+      "endTime": "20:30",
+      "note": "Pendiente de confirmación por el club. Si se realiza, equipado y listo a las 19:05."
     }
   ]
 }
