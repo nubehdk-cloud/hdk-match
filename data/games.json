@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17T11:02:43.993Z",
-  "checkedAt": "2026-12-17T11:02:43.993Z",
+  "checkedAt": "2026-12-24T11:04:08.132Z",
   "timezone": "Europe/Madrid",
   "updatePolicy": {
     "weekday": "TH",
@@ -1812,51 +1812,56 @@
       "id": "rfedh_u15",
       "label": "U15 Hielo · Majadahonda",
       "officialUrl": "https://www.hockey.fedhielo.com/league/3657",
-      "ok": true,
+      "ok": false,
       "games": 16,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "mode": "official-browser-calendar",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
     {
       "id": "rfedh_u18",
       "label": "U18 Hielo · Majadahonda",
       "officialUrl": "https://www.hockey.fedhielo.com/league/3646",
-      "ok": true,
+      "ok": false,
       "games": 20,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "mode": "official-browser-calendar",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
     {
       "id": "fmp_infantil",
       "label": "Infantil Madrileña · Las Rozas",
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "ok": true,
+      "ok": false,
       "games": 15,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "mode": "official-browser-calendar",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
     {
       "id": "fmp_infantil_pumas",
       "label": "Infantil Madrileña · Pumas Galapagar",
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4798&vista=calendar",
-      "ok": true,
+      "ok": false,
       "games": 15,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "mode": "official-browser-calendar",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
     {
       "id": "fmp_juvenil",
       "label": "Juvenil Madrileña · Las Rozas",
       "officialUrl": "https://www.hockeylinea.fmp.es/league/4798?liga=4799&vista=calendar",
-      "ok": true,
+      "ok": false,
       "games": 12,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "mode": "official-browser-calendar"
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "mode": "official-browser-calendar",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
     {
       "id": "rfep_infantil_oro",
@@ -1865,8 +1870,8 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     },
@@ -1877,11 +1882,11 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-17T11:02:43.993Z",
-      "error": "RFEP mantiene una restricción expresa a la extracción automatizada y reutilización sistemática para aplicaciones externas sin autorización; no se extrajo el calendario.",
+      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     }
   ],
-  "weeklySlot": "2026-12-17"
+  "weeklySlot": "2026-12-24"
 }
