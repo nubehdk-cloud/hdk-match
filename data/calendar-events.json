@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:53:33.593Z",
+  "generatedAt": "2026-12-30T07:28:34.788Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -417,6 +417,26 @@
       "calendar": true,
       "endTime": "20:30",
       "note": "Pendiente de confirmación por el club. Si se realiza, equipado y listo a las 19:05."
+    },
+    {
+      "id": "cal-4e285dd6ef7749dcbad562c3ac06a7ed",
+      "title": "Tecnificación Selección Madrileña",
+      "competition": "Tecnificación Federación",
+      "sport": "line",
+      "players": [
+        "andres"
+      ],
+      "date": "2027-01-17",
+      "time": "18:30",
+      "endTime": "20:00",
+      "place": "away",
+      "venue": "Pendiente de confirmar",
+      "calendarEventId": "4e285dd6ef7749dcbad562c3ac06a7ed",
+      "sourceId": "calendar",
+      "source": "Calendar",
+      "special": true,
+      "calendar": true,
+      "note": "Turno chicos."
     }
   ]
 }
