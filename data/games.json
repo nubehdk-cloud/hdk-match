@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17T11:02:43.993Z",
-  "checkedAt": "2026-12-24T11:04:08.132Z",
+  "checkedAt": "2026-12-31T11:05:11.384Z",
   "timezone": "Europe/Madrid",
   "updatePolicy": {
     "weekday": "TH",
@@ -1815,7 +1815,7 @@
       "ok": false,
       "games": 16,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "mode": "official-browser-calendar",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
@@ -1826,7 +1826,7 @@
       "ok": false,
       "games": 20,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "mode": "official-browser-calendar",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
@@ -1837,7 +1837,7 @@
       "ok": false,
       "games": 15,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "mode": "official-browser-calendar",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
@@ -1848,7 +1848,7 @@
       "ok": false,
       "games": 15,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "mode": "official-browser-calendar",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
@@ -1859,7 +1859,7 @@
       "ok": false,
       "games": 12,
       "lastSuccessAt": "2026-12-17T11:02:43.993Z",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "mode": "official-browser-calendar",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta."
     },
@@ -1870,7 +1870,7 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
@@ -1882,11 +1882,11 @@
       "ok": false,
       "games": 5,
       "lastSuccessAt": "2026-11-26",
-      "checkedAt": "2026-12-24T11:04:08.132Z",
+      "checkedAt": "2026-12-31T11:05:11.384Z",
       "error": "El navegador no pudo abrir el calendario oficial: net::ERR_HTTP2_PROTOCOL_ERROR. No se repitió la consulta.",
       "mode": "official-user-screenshot",
       "lastManualUpdateAt": "2026-11-26"
     }
   ],
-  "weeklySlot": "2026-12-24"
+  "weeklySlot": "2026-12-31"
 }
